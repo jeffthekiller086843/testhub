@@ -1,15 +1,3 @@
---// ================================================================\\--
---//  BLOX FRUITS MEGA HUB v5  -  FUSED EDITION                     \\--
---//  Gop tu: Redz Hub, Speed Hub X, Blue X Hub, Bacon Hub,          \\--
---//          Zen Hub, Astral Hub, Banana Hub, Hoho Hub, Cokka Hub   \\--
---//  KHONG TRUNG LAP: moi chuc nang chi co 1 toggle duy nhat        \\--
---//  Da BO tab Infinite / Dragon Storm theo yeu cau                 \\--
---//  GUI tu dung - khong can thu vien ngoai, khong the fail load    \\--
---//  Phim tat: RightShift = an/hien menu                            \\--
---//  CANH BAO: Trai dieu khoan Roblox. Dung acc phu!                \\--
---// ================================================================\\--
-
---// ---- GUARD: chay lai thi tat vong lap cu, khong bi nhan doi ----
 if getgenv().MHubStop then pcall(getgenv().MHubStop) end
 if getgenv().MHubGui then pcall(function() getgenv().MHubGui:Destroy() end) end
 local STOP = false
